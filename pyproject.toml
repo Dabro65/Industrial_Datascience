@@ -22,6 +22,7 @@ dependencies = [
     "sktime>=1.2.0",
     "statsmodels>=0.15.0",
     "tensorflow>=2.22.0rc0",
+    "torch>=2.15.0",
     "tslearn>=0.10.0",
 ]
 

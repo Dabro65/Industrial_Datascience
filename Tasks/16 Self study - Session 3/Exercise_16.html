@@ -9342,7 +9342,7 @@ Explain the ranking: why is each unimodal model limited by design, why does late
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MultimodalNet</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>  <span class="c1"># Gemeinsames Modell für beide Modalitäten</span>
@@ -9385,7 +9385,7 @@ Explain the ranking: why is each unimodal model limited by design, why does late
 <span class="p">)</span>
 
 <span class="c1"># Gesamtes Modell einschließlich beider Merkmalsextraktoren trainieren</span>
-<span class="n">model_intermediate</span> <span class="o">=</span> <span class="n">train_model</span><span class="p">(</span>
+<span class="n">model_multimodal</span> <span class="o">=</span> <span class="n">train_model</span><span class="p">(</span>
     <span class="n">MultimodalNet</span><span class="p">(),</span>
     <span class="n">multimodal_loader</span><span class="p">,</span>
     <span class="n">epochs</span><span class="o">=</span><span class="mi">60</span>              <span class="c1"># Für dieses Modell sind 60 Epochen vorgesehen</span>
@@ -9393,7 +9393,7 @@ Explain the ranking: why is each unimodal model limited by design, why does late
 
 <span class="c1"># Klassenwahrscheinlichkeiten auf den Testdaten berechnen</span>
 <span class="n">intermediate_test_probs</span> <span class="o">=</span> <span class="n">predict_proba</span><span class="p">(</span>
-    <span class="n">model_intermediate</span><span class="p">,</span>
+    <span class="n">model_multimodal</span><span class="p">,</span>
     <span class="n">img_test_tensor</span><span class="p">,</span>        <span class="c1"># Reihenfolge wie in forward: zuerst Bilder</span>
     <span class="n">ts_test_tensor</span>          <span class="c1"># Danach Vibrationssignale</span>
 <span class="p">)</span>

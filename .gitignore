@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 .vscode/
 .idea/
+/Tasks/23 Self study - Session 2/models/placement_error_model.joblib
